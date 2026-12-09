@@ -1,7 +1,7 @@
 services:
   mongodb:
     image: mongo:7
-    container_name: mongodb
+    container_name: sprint5-mongodb
     restart: unless-stopped
     ports:
       - "27017:27017"
@@ -10,6 +10,7 @@ services:
       MONGO_INITDB_ROOT_PASSWORD: admin123
     volumes:
       - mongo_data:/data/db
+      - ./files:/files
 
 volumes:
   mongo_data:
